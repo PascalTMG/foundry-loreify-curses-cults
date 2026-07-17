@@ -1,0 +1,29 @@
+.loreify-curses-cults-app .form-group {
+  margin-bottom: 6px;
+}
+.loreify-curses-cults-app input[type="text"] {
+  width: 100%;
+}
+.loreify-curses-cults-app .results {
+  max-height: 320px;
+  overflow-y: auto;
+}
+.loreify-curses-cults-app .result {
+  border: 1px solid #7773;
+  border-radius: 4px;
+  padding: 6px 8px;
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+.loreify-curses-cults-app .result-title {
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+.loreify-curses-cults-app .result.pending,
+.loreify-curses-cults-app .result.error {
+  font-style: italic;
+  color: #888;
+}
+.loreify-curses-cults-app .result.error {
+  color: #b33;
+}
